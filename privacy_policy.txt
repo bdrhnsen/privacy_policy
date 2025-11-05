@@ -1,0 +1,17 @@
+ Privacy Policy
+
+  - Kazim Okan Dolu built and publishes German Vocabulary Flashcards+. This policy
+    describes how the app handles information.
+  - The app does not collect, use, store, or share personal data (such as names, emails,
+    phone numbers), usage analytics, device identifiers, or location data.
+  - No account registration is required, and no notifications or background services
+    transmit data.
+  - The app does not integrate with third-party SDKs, ad networks, analytics providers,
+    or external services.
+  - Because no data is collected, the app is suitable for all ages, including children
+    under 13.
+  - If this policy changes, the updated version will be posted within the app and on its
+    Google Play listing, effective immediately upon publication.
+  - Privacy questions: bdrhnsen@gmail.com.
+
+  By using the app, you acknowledge this policy.
